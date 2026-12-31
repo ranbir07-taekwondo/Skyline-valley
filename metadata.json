@@ -1,0 +1,6 @@
+{
+  "name": "Skyline Valley",
+  "description": "Mobile-first 3D city-builder inspired by Cities: Skylines II with procedural 3D proximity spatial audio, icon-driven architectural SVG HUD, Day/Dusk lighting cycle with lit windows and streetlamps, seeded multi-variant procedural buildings, strict OBB collision placement, Power & Water utility gates, freeform edge-pan roads, RCI zoning, wealth tiers, taxes, and custom .glb asset loading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
